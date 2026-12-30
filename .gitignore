@@ -1,0 +1,15 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.swp
+
+# ServiceNow temporary files
+.temp_*
+
+# Local environment and credentials
+.env
+.env.*
